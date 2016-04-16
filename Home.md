@@ -1,1 +1,1 @@
-Welcome to the LoRaMac-node wiki!
+This is the how to page to help on the development of sensor node.
