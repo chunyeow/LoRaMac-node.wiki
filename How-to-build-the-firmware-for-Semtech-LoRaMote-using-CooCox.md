@@ -14,13 +14,13 @@ Download the ARM toolchain here:
 https://launchpad.net/gcc-arm-embedded/+download
 
 Select the toolchain as follow:  
-![](https://drive.google.com/open?id=0B1FnUMPUySnDdVByaWZ2amVLR00)
+![](https://github.com/chunyeow/LoRaMac-node/blob/master/image/Toolchain.jpg)
 
 ### Build the LoRaMote firmware
 
 1. Select the project (.coproj), in example LoRaMacClassA.coproj.
 2. Build the firmware by clicking build.
 
-![](https://drive.google.com/open?id=0B1FnUMPUySnDNzdhcHVkcGhhMGs)
+![](https://github.com/chunyeow/LoRaMac-node/blob/master/image/Project.jpg)
 
-![](https://drive.google.com/open?id=0B1FnUMPUySnDS3VpdW45M0xHdkU)
+![](https://github.com/chunyeow/LoRaMac-node/blob/master/image/Build.jpg)
